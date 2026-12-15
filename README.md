@@ -1,5 +1,5 @@
 # Stage-Ouvrier-COFICAB
-Rapport de stage ouvrier réalisé au sein de COFICAB Med dans le cadre de la première année du cycle ingénieur en Génie Industriel (2025-2026).
+Rapport de stage ouvrier réalisé au sein de COFICAB Med dans le cadre de la première année du cycle ingénieur en Génie Industriel (2024-2025).
 Présentation
 
 Ce dépôt contient mon rapport de stage ouvrier réalisé au sein de COFICAB Med, dans le cadre de ma première année du cycle ingénieur en Génie Industriel à l'École Nationale Supérieure d'Ingénieurs de Tunis (ENSIT).
