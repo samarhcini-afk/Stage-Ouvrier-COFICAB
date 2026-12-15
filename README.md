@@ -47,5 +47,5 @@ Le rapport de stage est disponible dans ce dépôt au format PDF.
 Année universitaire : 2024-2025
 Formation : Génie Industriel – ENSIT
 
-Année universitaire : 2025-2026
-Formation : Génie Industriel – ENSIT
+
+
